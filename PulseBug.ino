@@ -1,6 +1,6 @@
 /*******************************************************************
   PulseBug
-  http://xenbio.net/mdwiki/#!pulse_bug.md
+  https://metakits.cc/projects/pulsebug/
 
   The Artistic License 2.0
   Copyright (c) 2014 SeungBum Kim <picxenk@gmail.com>
